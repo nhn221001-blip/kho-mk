@@ -1,0 +1,4 @@
+body { font: 15px/1.5 -apple-system, "Segoe UI", sans-serif; margin: 16px; background: #fff; color: #111; }
+.pass { color: #17713f; }
+.fail { color: #b4262b; font-weight: 600; }
+#summary { font-weight: 700; }
